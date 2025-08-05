@@ -26,12 +26,12 @@ Users should be able to:
 
 ### Screenshot
 
-![](./Frontend-Mentor-Four-card-feature-section-08-04-2025_07_19_PM)
+![](./Frontend-Mentor-Four-card-feature-section-08-04-2025_07_19_PM.png)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution](https://www.frontendmentor.io/solutions/four-card-feature-using-flexbox-bDJENlgsIm)
+- Live Site URL: [Four Card Feature](https://clembrulee.github.io/four-card-feature/)
 
 ## My process
 
